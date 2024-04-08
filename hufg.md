@@ -1,0 +1,1 @@
+[CSE327_Software_Requirements_Specification_layout_update_1.pdf](https://github.com/Mr-Phenom/Guessing-Number-Game/files/14905076/CSE327_Software_Requirements_Specification_layout_update_1.pdf)
